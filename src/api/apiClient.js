@@ -1,4 +1,4 @@
-const API_BASE = '/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'https://web-dev-3-capstone-backend.onrender.com/api';
 
 // Helper to get stored tokens
 export const getAccessToken = () => localStorage.getItem('findit_access_token');
